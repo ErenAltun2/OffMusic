@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- OffMusic karanlık tema -->
+    <style name="Base.Theme.OffMusic" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF8A8A</item>
+        <item name="colorOnPrimary">#68000E</item>
+        <item name="colorPrimaryContainer">#920019</item>
+        <item name="colorOnPrimaryContainer">#FFDAD8</item>
+        <item name="colorSecondaryContainer">#5C1A1D</item>
+        <item name="colorOnSecondaryContainer">#FFDAD8</item>
+        <item name="android:windowBackground">?attr/colorSurface</item>
+    </style>
+</resources>

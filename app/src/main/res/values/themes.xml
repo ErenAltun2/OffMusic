@@ -1,0 +1,25 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- OffMusic aydınlık tema -->
+    <style name="Base.Theme.OffMusic" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#E5484D</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#FFDAD8</item>
+        <item name="colorOnPrimaryContainer">#410004</item>
+        <item name="colorSecondaryContainer">#FFDAD8</item>
+        <item name="colorOnSecondaryContainer">#410004</item>
+        <item name="android:windowBackground">?attr/colorSurface</item>
+    </style>
+
+    <style name="Theme.OffMusic" parent="Base.Theme.OffMusic" />
+
+    <!-- Kapak resimlerinin yuvarlak köşeleri -->
+    <style name="ShapeAppearance.OffMusic.Cover" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">8dp</item>
+    </style>
+
+    <style name="ShapeAppearance.OffMusic.BigCover" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+</resources>

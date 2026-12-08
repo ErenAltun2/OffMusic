@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ImageLoader: hangi resmin hangi satıra ait olduğunu takip etmek için -->
+    <item name="image_key" type="id" />
+</resources>
